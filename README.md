@@ -1,18 +1,20 @@
-# Warzone AI Montage
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/warzone-ai-montage-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/warzone-ai-montage.gif" alt="Warzone AI Montage · Two film reels and a moving audio waveform" width="100%">
+</picture>
 
-> Automatically builds a highlight montage from a folder of **Call of Duty: Warzone**
-> clips, combining computer vision (HUD kill detection), audio analysis and speech
-> transcription. **Work in progress** — see what runs out of the box below.
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; OpenCV · Whisper · FFmpeg &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/warzone-ai-montage.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/warzone-ai-montage.jpg)</sub>
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-template%20matching-5C3EE8?logo=opencv&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-render-007808?logo=ffmpeg&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+[Installation](#installation) &nbsp; · &nbsp; [Usage](#usage) &nbsp; · &nbsp; [Limitations](#limitations)
 
-Point it at a folder of clips/VODs and it finds the real highlights (multikills,
-2v1/3v1, squad wipes, victories, proximity-chat moments), keeps the best across all
-videos, and edits a 30 s–2 min clip: voices kept up front, music underneath, cuts
-synced to the beat.
+**Work in progress.** Turn a folder of Warzone clips into a highlight reel. The default pipeline uses HUD kill banners and Whisper transcripts to locate events and reactions.
+
+![Python](https://img.shields.io/badge/Python-3.11%2B-35353E?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-template%20matching-35353E?logo=opencv&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-render-35353E?logo=ffmpeg&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-35353E)
+
+The target is a 30-second to two-minute edit with clear voices, background music and cuts timed to the beat. See the signal table below for optional features.
 
 ## How it works — fused signals
 
