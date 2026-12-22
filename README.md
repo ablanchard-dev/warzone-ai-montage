@@ -16,6 +16,27 @@
 
 The target is a 30-second to two-minute edit with clear voices, background music and cuts timed to the beat. See the signal table below for optional features.
 
+<details>
+<summary><strong>From footage to a first cut</strong> · Diagram and example</summary>
+
+```mermaid
+flowchart TD
+A[Gameplay footage] --> B[HUD banners]
+A --> C[Whisper transcript]
+B --> D[Rank moments]
+C --> D
+D --> E[FFmpeg edit]
+classDef core fill:#191920,stroke:#FF509E,color:#FFF7FB
+class E core
+```
+
+Mark a few highlights by hand in a clip you own. Run the [default pipeline](#usage) and compare the selected moments with your list. A voice near a kill can be a teammate reacting, especially on a mixed audio track.
+
+**Suggested next check**  
+Keep the clip fixed and enable one optional signal at a time. Count missed highlights and unwanted cuts separately. See the [roadmap](#roadmap) for planned features.
+
+</details>
+
 ## How it works — fused signals
 
 Out of the box (fresh clone), the pipeline runs **two** signals: red kill-banner
@@ -202,3 +223,9 @@ Templates are setup-specific: they are not versioned (`.gitignore`); everyone ge
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
+
+---
+
+<a href="https://github.com/ablanchard-dev"><img width="100%" src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/edb1c33353f4785d3991c06272c768fb8bdbb7b2/assets/motion-hd/signature.gif" alt="DXT Research · Alexandre Blanchard"></a>
+
+[Profile](https://github.com/ablanchard-dev) &nbsp; / &nbsp; [DrDXT](https://github.com/ablanchard-dev/drdxt#readme) &nbsp; · &nbsp; [Lumenia](https://github.com/ablanchard-dev/lumenia#readme) &nbsp; / &nbsp; [All repositories](https://github.com/ablanchard-dev?tab=repositories)
